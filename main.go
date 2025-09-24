@@ -17,8 +17,8 @@ const (
 	url        = "https://cvs-data-public.s3.us-east-1.amazonaws.com/last-availability.json"
 	smtpServer = "smtp.gmail.com"
 	smtpPort   = "587"
-	sender     = "mya16384@gmail.com"  // replace with your Gmail
-	password   = "yrin glgd filr vrzt" // Gmail App Password
+	sender     = "mya16384@gmail.com" // replace with your Gmail
+	password   = ""                   // Gmail App Password
 	recipient  = "mya16384@gmail.com"
 	subject    = "Visa Slot Alert for B2 (Regular)"
 )
